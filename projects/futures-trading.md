@@ -2,7 +2,7 @@
 
 **Started learning to trade:** February 2026
 **Started building this system:** Late September 2026
-**Time spent:** About 14–16 hours a week
+**Time spent:** About 20 hours a week
 **Status:** Practice and backtesting only, no real money yet. A pre-registered test on 2026 data is running now.
 
 > **All results on this page are simulated.** They come from backtests and replay practice on historical market data, not live trading.
@@ -49,10 +49,3 @@ Only finished tests are posted.
 Looking back over all 281 trades, entries taken by 10:05 a.m. averaged **+0.22R** per trade. This came from reviewing past trades, so it isn't confirmed until a pre-registered test checks it.
 
 ## Current test
-
-A pre-registered test on 2026 data is running. Its results will be posted here once it ends.
-
-## Next steps
-
-- [ ] Finish the pre-registered 2026 test
-- [ ] If it confirms the strategy, take a prop firm evaluation (Tradeify Select 50K)
