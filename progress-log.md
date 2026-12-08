@@ -24,6 +24,21 @@ Newest entries first. Each entry covers what I did, what happened, and what's ne
 - Chose the home niche (decor, furniture, kitchen).
 - Created the Pinterest business account "Cozy Home Finds."
 
+## Late September – December 2026
+
+**Futures trading system (MNQ, practice only)**
+- Started building a rules-based system for trading the 9:30 a.m. New York open on Micro Nasdaq-100 futures, practicing on historical data only, with no real money.
+- Built replay trading desks with a journal, automatic scoring and a prop-firm evaluation tracker; a market-data pipeline (Databento); Monte Carlo simulations of prop-firm evaluations; and a TradingView indicator.
+- Ran Test 1 (65 trades, Feb–May 2023 data) and Test 2 (53 trades, May–Aug 2023 data), plus a build period on 2024–2026 data: 281 scored practice trades in total.
+- Wrote over 60 research notes on stop placement, breakeven rules, time-of-day and entry filters, and prop-firm rules.
+- Started a pre-registered test on 2026 data, with the rules frozen before it began. Results will be posted when it ends.
+- Spending about 20 hours a week on trading.
+
+## February 2026
+
+**Futures trading**
+- Started learning how to trade.
+
 ---
 
 <!-- Template for new entries:
